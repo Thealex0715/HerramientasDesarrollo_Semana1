@@ -238,6 +238,23 @@ h1, h2, h3, h4, h5,
 }
 
 
+//FOOTER
+.ftco-footer{
+	padding: 20px 0;
+	@include gradient-background();
+	color: $white;
+	p{
+		color: $white;
+		font-size: 14px;
+	}
+	a{
+		color: $white;
+		&:hover{
+			color: rgba(255,255,255,.8);
+		}
+	}
+}
+
 //BUTTON
 .btn {
 	cursor: pointer;
