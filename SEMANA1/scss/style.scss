@@ -16,6 +16,34 @@ $primary: #f35588;
 	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f75959', endColorstr='#f35587', GradientType=1 );
 }
 
+//HEADER
+.site-header{
+	.navbar{
+		@include gradient-background();
+		padding: 1rem 0;
+		.navbar-brand{
+			font-size: 22px;
+			font-weight: 700;
+			color: $white;
+			letter-spacing: 1px;
+			&:hover{
+				color: $white;
+			}
+		}
+		.nav-link{
+			color: rgba(255,255,255,.85);
+			font-weight: 500;
+			padding: 0.5rem 1rem;
+			&:hover{
+				color: $white;
+			}
+		}
+		.navbar-toggler{
+			border-color: rgba(255,255,255,.5);
+		}
+	}
+}
+
 body{
 	font-family: $font-primary;
 	font-size: 16px;

@@ -8390,3 +8390,30 @@ h1, h2, h3, h4, h5,
         border: 1px solid transparent;
         background: #fff;
         color: #000; }
+
+/* HEADER */
+.site-header .navbar {
+  background: rgba(247,89,89,1);
+  background: -moz-linear-gradient(-45deg, rgba(247,89,89,1) 0%, rgba(243,85,135,1) 100%);
+  background: -webkit-gradient(left top, right bottom, color-stop(0%, rgba(247,89,89,1)), color-stop(100%, rgba(243,85,135,1)));
+  background: -webkit-linear-gradient(-45deg, rgba(247,89,89,1) 0%, rgba(243,85,135,1) 100%);
+  background: -o-linear-gradient(-45deg, rgba(247,89,89,1) 0%, rgba(243,85,135,1) 100%);
+  background: -ms-linear-gradient(-45deg, rgba(247,89,89,1) 0%, rgba(243,85,135,1) 100%);
+  background: linear-gradient(135deg, rgba(247,89,89,1) 0%, rgba(243,85,135,1) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f75959', endColorstr='#f35587', GradientType=1 );
+  padding: 1rem 0; }
+.site-header .navbar .navbar-brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px; }
+.site-header .navbar .navbar-brand:hover {
+  color: #fff; }
+.site-header .navbar .nav-link {
+  color: rgba(255,255,255,.85);
+  font-weight: 500;
+  padding: 0.5rem 1rem; }
+.site-header .navbar .nav-link:hover {
+  color: #fff; }
+.site-header .navbar .navbar-toggler {
+  border-color: rgba(255,255,255,.5); }
